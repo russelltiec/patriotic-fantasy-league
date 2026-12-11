@@ -1,0 +1,21 @@
+﻿# Python / Django
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+db.sqlite3
+*.env
+
+# Node / React
+node_modules/
+dist/
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS / IDE
+.vscode/
+.DS_Store
+Thumbs.db
